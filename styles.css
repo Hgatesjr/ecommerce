@@ -455,15 +455,7 @@ select {
   max-width: 200px;
 }
 
-.books__loading {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding-top: 60px;
-  font-size: 60px;
-  color: #7342d6;
-}
+
 
 .books__loading--spinner {
   display: none !important;
